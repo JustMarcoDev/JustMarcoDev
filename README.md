@@ -24,4 +24,4 @@ Me gusta crear software útil y experiencias interactivas, y convertir ideas en 
 
 ## Proyecto destacado
 
-**[Portafolio](https://github.com/JustMarcoDev/portafolio):** mi web personal, en cuatro idiomas y con figuras 3D interactivas hechas con cubos. El motor 3D es propio y no usa librerías.
+**Portafolio:** mi web personal, en cuatro idiomas y con figuras 3D interactivas hechas con cubos. El motor 3D es propio y no usa librerías.
